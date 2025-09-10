@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Service</title>
+    <link rel="stylesheet" href="service1.css">
+
+	<!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+	<link rel="stylesheet" type="text/css" href="engine0/style.css" />
+	<script type="text/javascript" src="engine0/jquery.js"></script>
+	<!-- End WOWSlider.com HEAD section -->
+	<!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+	<link rel="stylesheet" type="text/css" href="engine1/style.css" />
+	<!--script type="text/javascript" src="engine1/jquery.js"></script-->
+	<!-- End WOWSlider.com HEAD section -->
+	<!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+	<link rel="stylesheet" type="text/css" href="engine2/style.css" />
+	<!--script type="text/javascript" src="engine2/jquery.js"></script-->
+	<!-- End WOWSlider.com HEAD section --></head>
+
+	
+<body>
+     <div class="header">
+        <div class="section1">
+        <h1>Abdullah <span> Al-Dailmai</span></h1>
+    </div>
+    <div class="section2">
+            <i class='bx bx-menu' id="menu-icon"></i>
+        <ul>
+         <li><a href="../index.html" >HOME</a></li>
+        <li><a href="../about_my/abuot.html">About me</a></li>
+        <li><a href="../register/reg.html"  >Login</a></li>
+        <li><a href="myservice/service.html" class="active">Service</a></li>
+        <li><a href="#">Image</a></li>
+       
+    </ul>
+    </div>
+    </div>
+    <div class="main">
+        <div class="item item1">
+	<!-- Start WOWSlider.com BODY section --> <!-- add to the <body> of your page -->
+	<div id="wowslider-container0">
+	<div class="ws_images"><ul>
+		<li><img src="data0/images/web1.png" alt="web1" title="web1" id="wows0_0"/>Web Design</li>
+		<li><img src="data0/images/web2.png" alt="web2" title="web2" id="wows0_1"/></li>
+		<li><img src="data0/images/web3.png" alt="web3" title="web3" id="wows0_2"/></li>
+		<li><img src="data0/images/web4.png" alt="web4" title="web4" id="wows0_3"/></li>
+		<li><img src="data0/images/web5.png" alt="web5" title="web5" id="wows0_4"/></li>
+		<li><a href="http://wowslider.net"><img src="data0/images/web6.png" alt="bootstrap carousel example" title="web6" id="wows0_5"/></a></li>
+		<li><img src="data0/images/web7.png" alt="web7" title="web7" id="wows0_6"/></li>
+	</ul></div>
+	<div class="ws_bullets"><div>
+		<a href="#" title="web1"><span><img src="data0/tooltips/web1.png" alt="web1"/>1</span></a>
+		<a href="#" title="web2"><span><img src="data0/tooltips/web2.png" alt="web2"/>2</span></a>
+		<a href="#" title="web3"><span><img src="data0/tooltips/web3.png" alt="web3"/>3</span></a>
+		<a href="#" title="web4"><span><img src="data0/tooltips/web4.png" alt="web4"/>4</span></a>
+		<a href="#" title="web5"><span><img src="data0/tooltips/web5.png" alt="web5"/>5</span></a>
+		<a href="#" title="web6"><span><img src="data0/tooltips/web6.png" alt="web6"/>6</span></a>
+		<a href="#" title="web7"><span><img src="data0/tooltips/web7.png" alt="web7"/>7</span></a>
+	</div></div><div class="ws_script" style="position:absolute;left:-99%"><a href="http://wowslider.net">wow slider</a> by WOWSlider.com v9.0</div>
+	<div class="ws_shadow"></div>
+	</div>	
+	<script type="text/javascript" src="engine0/wowslider.js"></script>
+	<script type="text/javascript" src="engine0/script.js"></script>
+	<!-- End WOWSlider.com BODY section -->
+	
+	<h1>Professionally developing a website</h1><p>Professionally developing a website with stunning layouts</p></div>
+        <div class="item item2">
+	<p>dj</p></div>
+        <div class="item item3">
+	<!-- Start WOWSlider.com BODY section --> <!-- add to the <body> of your page -->
+	<div id="wowslider-container2">
+	<div class="ws_images"><ul>
+		<li><img src="data2/images/program1.png" alt="program1" title="program1" id="wows2_0"/></li>
+		<li><img src="data2/images/program2.png" alt="program2" title="program2" id="wows2_1"/></li>
+		<li><img src="data2/images/program3.png" alt="program3" title="program3" id="wows2_2"/></li>
+		<li><img src="data2/images/program4.png" alt="program4" title="program4" id="wows2_3"/></li>
+		<li><a href="http://wowslider.net"><img src="data2/images/program5.png" alt="bootstrap carousel example" title="program5" id="wows2_4"/></a></li>
+		<li><img src="data2/images/program7.png" alt="program7" title="program7" id="wows2_5"/></li>
+	</ul></div>
+	<div class="ws_bullets"><div>
+		<a href="#" title="program1"><span><img src="data2/tooltips/program1.png" alt="program1"/>1</span></a>
+		<a href="#" title="program2"><span><img src="data2/tooltips/program2.png" alt="program2"/>2</span></a>
+		<a href="#" title="program3"><span><img src="data2/tooltips/program3.png" alt="program3"/>3</span></a>
+		<a href="#" title="program4"><span><img src="data2/tooltips/program4.png" alt="program4"/>4</span></a>
+		<a href="#" title="program5"><span><img src="data2/tooltips/program5.png" alt="program5"/>5</span></a>
+		<a href="#" title="program7"><span><img src="data2/tooltips/program7.png" alt="program7"/>6</span></a>
+	</div></div><div class="ws_script" style="position:absolute;left:-99%"><a href="http://wowslider.net">css slider</a> by WOWSlider.com v9.0</div>
+	<div class="ws_shadow"></div>
+	</div>	
+	<script type="text/javascript" src="engine2/wowslider.js"></script>
+	<script type="text/javascript" src="engine2/script.js"></script>
+	<!-- End WOWSlider.com BODY section --><p>kdd</p></div>
+      
+        
+        
+    </div>
+</body>
+</html>

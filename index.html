@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devllober Abdullah  Al-Dailmai</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+<!-- أيقونات PNG -->
+<link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="image/favicon-16x16.png">
+
+
+<link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch-icon.png">
+
+
+<link rel="icon" type="image/png" sizes="192x192" href="image/android-chrome-192x192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="image/android-chrome-512x512.png">
+
+
+    <meta name="">
+</head>
+<body>
+    <header>
+        <div class="section1">
+        <h1>Abdullah <span> Al-Dailmai</span></h1>
+    </div>
+        <div class="section2">
+            <i class='bx bx-menu' id="menu-icon"></i>
+        <ul>
+         <li><a href="index.html"class="active"   >HOME</a></li>
+        <li><a href="contant/abuot.html">About me</a></li>
+        <li><a href="contant/reg.html">Login</a></li>
+        <li><a href="contant/progect.html">project</a></li>
+        <li><a href="contant/myservice/service.html">service</a></li>
+        <li><a href="contant/contant.html">Contact us</a></li>
+       
+       
+    </ul>
+    
+    </div>
+    </header>
+    <div class="contint">
+        <div class="about">
+           <h3>About Used</h3>
+        <h1>The Site is divided into several<br>  <span >Section</span> & Service</h1>
+        <p>It was devloped in 2025 by devloper<br> <p><span >Abdullah Lotf Al_dailmai</span>,<br>In the  <span >final web project </span></p>
+           
+             <div class="pooter">
+            <i class="fab fa-brands fa-facebook-f"></i>
+            <i class="fab fa-brands fa-instagram"></i>
+            <i class="fab fa-brands fa-whatsapp"></i>
+            <i class="fab fa-brands fa-x-twitter"></i>
+        </div>
+        </div>
+        <div class="img">
+            <img src="image/main5.jpg">
+
+            
+        </div>
+       
+
+    </div>
+      <script src="https://kit.fontawesome.com/9e9696f065.js" crossorigin="anonymous"></script> 
+    <script>
+  const menuIcon = document.getElementById("menu-icon");
+  const navList = document.querySelector(".section2 ul");
+  const navLinks = document.querySelectorAll(".section2 ul li a");
+
+  menuIcon.addEventListener("click", () => {
+    navList.classList.toggle("show");
+  });
+
+  navLinks.forEach(link => {
+    link.addEventListener("click", () => {
+      navList.classList.remove("show");
+    });
+  });
+</script>
+
+ 
+</body>
+</html>

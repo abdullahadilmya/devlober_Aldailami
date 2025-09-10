@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devllober Abdullah  Al-Dailmai</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+<!-- أيقونات PNG -->
+<link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="image/favicon-16x16.png">
+
+
+<link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch-icon.png">
+
+
+<link rel="icon" type="image/png" sizes="192x192" href="image/android-chrome-192x192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="image/android-chrome-512x512.png">
+
+
+    <meta name="">
+
+</head>
+<body>
+  <header>
+    <div class="section1"><h1><span> Al-Dailmai</span></h1></div>
+    <div class="section2">
+         <i class='bx bx-menu' id="menu-icon"></i>
+         <ul>
+         <li><a href="../index.html">HOME</a></li>
+        <li><a href="abuot.html"   >About me</a></li>
+        <li><a href="reg.html">Login</a></li>
+        <li><a href="progect.html"  class="active">project</a></li>
+        <li><a href="myservice/service.html">service</a></li>
+        <li><a href="contant.html">Contact us</a></li>
+       
+       
+    </ul>
+    </div>
+  </header> 
+  <div class="pro">
+  <main>
+
+     <div class="image img1">
+
+            <i class='bx bxl-html5' ></i>
+            <h2>Personal website</h2>
+            <p>A personal website It contains several pages created using HTML, CSS.</p>
+            <button>Click here</button>
+        </div>
+        <div class="image img2">
+            <i class='bx bx-code-curly'></i>
+            <h2>Accounting system</h2>
+            <p>A simple accounting system that contains interfaces using HTML, CSS, and JavaScript.</p>
+            <button>Click here</button>
+        </div>
+        <div class="image img3">
+            <i class='bx bxl-c-plus-plus'></i>
+            <h2>Commercial system</h2>
+            <p>A semi-complete commercial system programmed in C++.</p>
+            <button>Click here</button>
+        </div>
+        <div class="image img4">
+            <i class='bx bxl-python' ></i>
+            <h2>Hospital system</h2>
+            <p>A complete hospital programmed with object-oriented language in Python.</p>
+            <button>Click here</button>
+        </div>
+
+
+
+        </div>
+    </main>
+    </div>
+     <script>
+  const menuIcon = document.getElementById("menu-icon");
+  const navList = document.querySelector(".section2 ul");
+  const navLinks = document.querySelectorAll(".section2 ul li a");
+
+
+  menuIcon.addEventListener("click", () => {
+    navList.classList.toggle("show");
+  });
+
+  
+  navLinks.forEach(link => {
+    link.addEventListener("click", () => {
+      navList.classList.remove("show");
+    });
+  });
+</script>
+    
+</body>
+</html>

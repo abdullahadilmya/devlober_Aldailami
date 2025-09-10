@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/style.css">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- رابط مكتبة الأيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="section1">
+        <h1>Abdullah <span> Al-Dailmai</span></h1>
+    </div>
+    <div class="section2">
+            <i class='bx bx-menu' id="menu-icon"></i>
+       <ul>
+         <li><a href="../index.html">HOME</a></li>
+        <li><a href="abuot.html"  >About me</a></li>
+        <li><a href="reg.html"  class="active">Login</a></li>
+        <li><a href="progect.html">project</a></li>
+        <li><a href="myservice/service.html">service</a></li>
+        <li><a href="contant.html">Contact us</a></li>
+       
+       
+    </ul>
+    </div>
+    </header>
+    <div class="form-container">
+        <div class="toggle-buttons">
+            <button id="login-btn" class="toggle-btn">Log in</button>
+            <button id="register-btn" class="toggle-btn active">Register</button>
+        </div>
+        
+        <!-- نموذج تسجيل الدخول -->
+        <form id="login-form" class="form">
+            <div class="input-group">
+                <input type="text" id="login-user" name="user" required>
+                <label for="login-user">User</label>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" name="password" required>
+                <label for="password">Password</label>
+            </div>
+            <button type="submit" class="submit-btn">Log in</button>
+        </form>
+
+        <!-- نموذج التسجيل -->
+        <form id="register-form" class="form active">
+            <div class="input-group">
+                <input type="text" id="reg-user" name="user" required>
+                <label for="reg-user">User</label>
+            </div>
+            <div class="input-group">
+                <input type="email" id="reg-email" name="email" required maxlength="10">
+                <label for="reg-email">Email</label>
+            </div>
+            <div class="input-group">
+                <input type="password" id="reg-password" name="password" required >
+                <label for="reg-password">Password</label>
+            </div>
+            <div class="input-group">
+                <input type="date" id="reg-email" name="date" required max="2024-01-01" min="1990-01-01">
+                <label for="reg-email">Email</label>
+            </div>
+            <button type="submit" class="submit-btn">Register</button>
+        </form>
+
+    </div>
+
+    <script>
+  const menuIcon = document.getElementById("menu-icon");
+  const navList = document.querySelector(".section2 ul");
+  const navLinks = document.querySelectorAll(".section2 ul li a");
+
+  // إظهار/إخفاء القائمة عند الضغط على الأيقونة
+  menuIcon.addEventListener("click", () => {
+    navList.classList.toggle("show");
+  });
+
+  // إخفاء القائمة عند الضغط على أي رابط
+  navLinks.forEach(link => {
+    link.addEventListener("click", () => {
+      navList.classList.remove("show");
+    });
+  });
+</script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    const loginBtn = document.getElementById('login-btn');
+    const registerBtn = document.getElementById('register-btn');
+    const loginForm = document.getElementById('login-form');
+    const registerForm = document.getElementById('register-form');
+
+    // عند الضغط على زر تسجيل الدخول
+    loginBtn.addEventListener('click', function() {
+
+        // إظهار نموذج تسجيل الدخول وإخفاء نموذج التسجيل
+        loginForm.classList.add('active');
+        registerForm.classList.remove('active');
+        
+        // تفعيل زر تسجيل الدخول وإلغاء تفعيل زر التسجيل
+        loginBtn.classList.add('active');
+        registerBtn.classList.remove('active');
+
+        
+    });
+
+    // عند الضغط على زر التسجيل
+    registerBtn.addEventListener('click', function() {
+        // تفعيل زر التسجيل وإلغاء تفعيل زر تسجيل الدخول
+        registerBtn.classList.add('active');
+        loginBtn.classList.remove('active');
+
+        // إظهار نموذج التسجيل وإخفاء نموذج تسجيل الدخول
+        registerForm.classList.add('active');
+        loginForm.classList.remove('active');
+    });
+});
+</script>
+</body>
+</html>
